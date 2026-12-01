@@ -7,6 +7,7 @@
 <h3 align="center">You can bury your zombie subscriptions once. New ones rise every month.<br>The Reaper is a Kiro Crew app that re-checks your bank statements on the 1st, on your own machine,<br>and messages you when something new starts feeding or a price goes up.</h3>
 
 <p align="center">
+  <a href="https://youtu.be/JdEOxvZNxN8"><img alt="Watch the demo" src="https://img.shields.io/badge/▶_Watch_the_demo-2_min-F2994A?style=for-the-badge&labelColor=0B0D12"></a>
   <a href="#-install-it"><img alt="Install it" src="https://img.shields.io/badge/🦇_Install_it-5_steps-A99BF2?style=for-the-badge&labelColor=0B0D12"></a>
   <a href="#-try-the-demo"><img alt="Try the demo" src="https://img.shields.io/badge/▶_Try_the_demo-2_rounds-8FD694?style=for-the-badge&labelColor=0B0D12"></a>
   <a href="https://github.com/zaxcoraider/zombills"><img alt="Zombills web app" src="https://img.shields.io/badge/🌐_Zombills-web_app-ECE6D6?style=for-the-badge&labelColor=0B0D12"></a>
@@ -22,6 +23,11 @@
   <a href="#-privacy"><img alt="Statements read in place" src="https://img.shields.io/badge/Statements-read_in_place-8FD694?style=flat-square&labelColor=0B0D12"></a>
   <a href="#-proof"><img alt="453 tests" src="https://img.shields.io/badge/Tests-453_passing-ECE6D6?style=flat-square&labelColor=0B0D12"></a>
   <a href="LICENSE"><img alt="MIT license" src="https://img.shields.io/badge/License-MIT-ECE6D6?style=flat-square&labelColor=0B0D12"></a>
+</p>
+
+<p align="center">
+  <a href="https://youtu.be/JdEOxvZNxN8"><img src="docs/demo-video.jpg" alt="Watch the Zombills demo video on YouTube, with The Reaper on Telegram" width="70%"></a>
+  <br><sub>▶ <a href="https://youtu.be/JdEOxvZNxN8"><b>Watch the 2-minute demo</b></a>. The Reaper starts at 1:16: the monthly alert on Telegram, a <code>bury Netflix</code> reply, and the Graveyard page.</sub>
 </p>
 
 <p align="center">
